@@ -1,0 +1,53 @@
+# =========================
+# Node.js
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# =========================
+# React Native / Metro
+# =========================
+.metro-health-check*
+__generated__/
+
+# =========================
+# Android Build & Cache
+# =========================
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+*.apk
+*.aab
+# Bỏ qua các file keystore bảo mật, ngoại trừ debug.keystore mặc định
+*.keystore
+!android/app/debug.keystore
+
+# =========================
+# iOS Build & Cache
+# =========================
+ios/build/
+ios/Pods/
+ios/Podfile.lock
+*.xcworkspace
+xcuserdata/
+
+# =========================
+# IDE & OS Files (VS Code, Windows, macOS)
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.development
+.env.production
